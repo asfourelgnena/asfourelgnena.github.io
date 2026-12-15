@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ستوديو عصفور | Asfour Studio</title>
+<meta name="description" content="ستوديو عصفور — مواقع القنوات والمشاريع: ستوديو عصفور، مطبخ أم ميدو، الهدف الذهبي، طريق الحرير، حكايات، بيري وروزة.">
+<meta property="og:title" content="ستوديو عصفور | Asfour Studio">
+<meta property="og:description" content="ستوديو عصفور — مواقع القنوات والمشاريع.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#070d1c; --card:#0d1a31; --cream:#f5eddd; --gold:#d8a94b;
+    --gold-dim:#8a6a2a; --line:rgba(216,169,75,.20); --muted:#a7b3c9;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; background:
+      radial-gradient(1100px 520px at 50% -12%, rgba(216,169,75,.13), transparent 62%),
+      var(--bg);
+    color:var(--cream); font-family:'Cairo',system-ui,-apple-system,sans-serif;
+    display:flex; flex-direction:column; align-items:center;
+    padding:clamp(28px,7vw,72px) 20px 32px;
+  }
+  header{text-align:center; max-width:760px}
+  .mark{
+    width:64px;height:64px;border-radius:50%;margin:0 auto 18px;
+    border:2px solid var(--gold); display:grid;place-items:center;
+    font-weight:900; font-size:1.5rem; color:var(--gold);
+    background:rgba(216,169,75,.08);
+  }
+  h1{margin:0; font-size:clamp(1.7rem,5.4vw,2.6rem); font-weight:900; letter-spacing:.2px}
+  .en{margin:6px 0 0; font-size:.86rem; letter-spacing:.32em; color:var(--gold-dim); font-weight:700}
+  .tag{margin:18px auto 0; max-width:520px; color:var(--muted); font-size:clamp(.98rem,2.6vw,1.08rem); line-height:1.85}
+  main{width:100%; max-width:980px; margin:clamp(28px,6vw,48px) auto 0}
+  .grid{display:grid; gap:14px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  a.card{
+    display:flex; align-items:center; justify-content:space-between; gap:14px;
+    padding:20px 20px; border:1px solid var(--line); border-radius:16px;
+    background:var(--card); color:var(--cream); text-decoration:none;
+    transition:transform .18s ease, border-color .18s ease, background .18s ease;
+  }
+  a.card:hover,a.card:focus-visible{
+    transform:translateY(-2px); border-color:var(--gold); 
+    background:#11213c; outline:none;
+  }
+  .card b{display:block; font-size:1.06rem; font-weight:700}
+  .card span{display:block; margin-top:4px; font-size:.84rem; color:var(--muted); line-height:1.6}
+  .arrow{color:var(--gold); font-size:1.1rem; flex:0 0 auto}
+  footer{margin-top:auto; padding-top:clamp(32px,7vw,56px); text-align:center; color:var(--muted); font-size:.8rem}
+  footer a{color:var(--gold-dim); text-decoration:none}
+  footer a:hover{color:var(--gold)}
+</style>
+</head>
+<body>
+  <header>
+    <div class="mark" aria-hidden="true">ع</div>
+    <h1>ستوديو عصفور</h1>
+    <p class="en">ASFOUR STUDIO</p>
+    <p class="tag">قنوات عربية وإنجليزية في المال والرياضة والحكايات والمطبخ، وكل قناة ليها موقعها.</p>
+  </header>
+
+  <main>
+    <div class="grid">
+      <a class="card" href="/studio/">
+        <div><b>ستوديو عصفور</b><span>البراندات والخدمات والتواصل</span></div>
+        <span class="arrow" aria-hidden="true">←</span>
+      </a>
+      <a class="card" href="/matbakh/">
+        <div><b>مطبخ أم ميدو</b><span>وصفات وطبخ بيتي</span></div>
+        <span class="arrow" aria-hidden="true">←</span>
+      </a>
+      <a class="card" href="/hadaf/">
+        <div><b>الهدف الذهبي</b><span>أخبار الكورة المصرية وجدول الدوري</span></div>
+        <span class="arrow" aria-hidden="true">←</span>
+      </a>
+      <a class="card" href="/silkroad/">
+        <div><b>طريق الحرير</b><span>وعي مالي بلغة بسيطة</span></div>
+        <span class="arrow" aria-hidden="true">←</span>
+      </a>
+      <a class="card" href="/storybook/">
+        <div><b>Storybook Adventures</b><span>حكايات وأساطير حقيقية بالإنجليزي</span></div>
+        <span class="arrow" aria-hidden="true">←</span>
+      </a>
+      <a class="card" href="/beriwrosa/">
+        <div><b>بيري وروزة</b><span>حواديت قبل النوم وألغاز للأطفال</span></div>
+        <span class="arrow" aria-hidden="true">←</span>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p>ستوديو عصفور · <a href="mailto:asfourelgnena@proton.me">asfourelgnena@proton.me</a></p>
+  </footer>
+</body>
+</html>
